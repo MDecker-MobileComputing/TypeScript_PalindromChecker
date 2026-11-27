@@ -1,5 +1,19 @@
 {
+  "name": "typescript-palindrom-checker",
+  "version": "1.0.0",
+  "description": "A TypeScript application to check if a word is a palindrome",
+  "main": "dist/PalindromChecker.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/PalindromChecker.js",
+    "dev": "ts-node PalindromChecker.ts"
+  },
+  "keywords": ["palindrome", "typescript"],
+  "author": "",
+  "license": "BSD-3-Clause",
   "devDependencies": {
-    "@types/node": "^22.10.1"
+    "@types/node": "^22.0.0",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.0"
   }
 }

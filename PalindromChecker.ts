@@ -3,14 +3,14 @@
  */
 
 
-const readline = require("readline");
+import * as readline from "readline";
 
 const rl = readline.createInterface({
-  input: process.stdin,
+  input : process.stdin,
   output: process.stdout
 });
 
-rl.question("\nWort eingeben > ", function( eingabe: string ) {
+rl.question( "\nWort eingeben > ", function( eingabe: string ) {
 
   const eingabeNormalisiert = eingabe.trim().toLowerCase();
   const laenge = eingabeNormalisiert.length;
