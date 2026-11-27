@@ -2,39 +2,39 @@
 
 <br>
 
-The [TypeScript file](PalindromChecker.ts) contained in this repository is to be completed as exercise.
-Once completed, the program can check if the word entered by the user is a [palindrome](https://en.wikipedia.org/wiki/Palindrome) or not.
+Die [TypeScript-Datei](PalindromChecker.ts) in diesem Repository soll als Übung vervollständigt werden.
+Nach der Fertigstellung kann das Programm überprüfen, ob das vom Benutzer eingegebene Wort ein [Palindrom](https://en.wikipedia.org/wiki/Palindrome) ist oder nicht.
 
-You can use the JavaScript code in [this function](https://github.com/MDecker-MobileComputing/HTML_BootstrapUndJQuery/blob/master/docs/PalindromChecker/meinCode.js#L15-L37) as reference for the algorithmn.
+Sie können den JavaScript-Code in [dieser Funktion](https://github.com/MDecker-MobileComputing/HTML_BootstrapUndJQuery/blob/master/docs/PalindromChecker/meinCode.js#L15-L37) als Referenz für den Algorithmus verwenden.
 
 <br>
 
 ----
-## Usage ##
+## Verwendung ##
 
 <br>
 
-**Prerequisite:**
-Ensure that [node-ts](https://www.npmjs.com/package/ts-node) is installed; for this you can enter `ts-node --version`. If is is not installed, then you can install it with the following command:
+**Voraussetzung:**
+Stellen Sie sicher, dass [ts-node](https://www.npmjs.com/package/ts-node) installiert ist. Sie können dies mit `ts-node --version` überprüfen. Falls es nicht installiert ist, können Sie es mit dem folgenden Befehl installieren:
 ```
 npm install -g ts-node
 ```
 
 <br>
 
-* Clone or download this repository.
-* Execute `npm install` in the folder.
-* Run the program with `ts-node PalindromChecker.ts`.
+* Klonen oder laden Sie dieses Repository herunter.
+* Führen Sie `npm install` im Ordner aus.
+* Starten Sie das Programm mit `ts-node PalindromChecker.ts`.
 
 <br>
 
 ----
 
-## License ##
+## Lizenz ##
 
 <br>
 
-See the [LICENSE file](LICENSE.md) for license rights and limitations (BSD 3-Clause License)
-for the files in this repository.
+Siehe die [LICENSE-Datei](LICENSE.md) für Lizenzrechte und Einschränkungen (BSD 3-Clause License)
+für die Dateien in diesem Repository.
 
 <br>
