@@ -16,7 +16,7 @@ rl.question( "\nWort eingeben > ", function( eingabe: string ) {
   const laenge = eingabeNormalisiert.length;
   if ( laenge === 0 ) {
 
-    console.log("Kein Wort zum Überprüfen eingegeben, Abbruch!\n");
+    console.log( "Kein Wort zum Überprüfen eingegeben, Abbruch!\n" );
 
   } else {
 
